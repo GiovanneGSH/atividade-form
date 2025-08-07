@@ -1,0 +1,31 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;  
+}
+
+body{
+  font-family: sans-serif;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.formulario{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#botao{
+  background-color: darkgray;
+  font-weight: bold;
+  border: none;
+  color: white;
+  width: 120px;
+  height: 45px;
+  border-radius: 5px;  
+}
